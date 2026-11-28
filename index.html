@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A kid-friendly dog trivia game with Easy, Medium, and Hard modes. Fifteen questions each game, picked at random from 50.">
+  <title>Dog Trivia Challenge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1 class="title">🐾 Dog Trivia Challenge 🐾</h1>
+
+    <section id="start-screen">
+      <p class="lede">Pick a level. Each game has 15 questions picked at random from 50, so it is different every time!</p>
+      <div class="stack">
+        <button type="button" class="mode-btn easy" data-mode="easy">
+          <div class="name">🐶 Easy <span class="tag">· Puppy Level</span></div>
+          <div class="blurb">Super basic dog facts. Perfect for warming up!</div>
+          <div class="cta">15 questions · Tap to play!</div>
+        </button>
+        <button type="button" class="mode-btn medium" data-mode="medium">
+          <div class="name">🐕 Medium <span class="tag">· Good Dog Level</span></div>
+          <div class="blurb">Breeds, behavior, and how dogs' bodies work.</div>
+          <div class="cta">15 questions · Tap to play!</div>
+        </button>
+        <button type="button" class="mode-btn hard" data-mode="hard">
+          <div class="name">🏆 Hard <span class="tag">· Top Dog Level</span></div>
+          <div class="blurb">Tricky facts about history, records, and science!</div>
+          <div class="cta">15 questions · Tap to play!</div>
+        </button>
+      </div>
+    </section>
+
+    <section id="play-screen" class="hidden">
+      <div class="meta" id="play-meta"></div>
+      <div class="progress" aria-hidden="true"><span id="play-bar"></span></div>
+      <div class="pic-frame">
+        <img id="play-pic" alt="A dog picture clue for this question" width="1000" height="800">
+      </div>
+      <div class="question" id="play-q"></div>
+      <div class="choices" id="play-choices"></div>
+      <div id="play-feedback"></div>
+    </section>
+
+    <section id="end-screen" class="hidden">
+      <div class="end-card" id="end-card"></div>
+      <div class="stack" style="margin-top:16px">
+        <button type="button" class="action" id="btn-again">🔁 Play again</button>
+        <button type="button" class="action gold" id="btn-home">🏠 Change mode</button>
+      </div>
+    </section>
+  </main>
+  <script src="questions.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
