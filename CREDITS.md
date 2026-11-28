@@ -17,8 +17,11 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://images.dog.ceo/breeds/labrador/n02099712_7133.jpg
 
 ### `images/easy-02.jpg` — Easy question 2
-- Source: [Dog CEO API](https://dog.ceo/dog-api/)
-- Image URL: https://images.dog.ceo/breeds/boxer/n02108089_3669.jpg
+- Source: Wikimedia Commons (File:Golden-retriever-1827903 1920.jpg)
+- Author: RetyiRetyi
+- License: [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- File page: https://commons.wikimedia.org/wiki/File:Golden-retriever-1827903_1920.jpg
+- Image URL: https://upload.wikimedia.org/wikipedia/commons/8/88/Golden-retriever-1827903_1920.jpg
 
 ### `images/easy-03.jpg` — Easy question 3
 - Source: [Dog CEO API](https://dog.ceo/dog-api/)
