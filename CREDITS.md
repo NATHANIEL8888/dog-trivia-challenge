@@ -66,10 +66,10 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://images.dog.ceo/breeds/corgi-cardigan/n02113186_2419.jpg
 
 ### `images/easy-12.jpg` — Easy question 12
-- Source: Wikimedia Commons (File:Tying friendship bracelet.jpg)
-- Author: Satbir Singh
-- License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:Tying_friendship_bracelet.jpg
+- Source: Wikimedia Commons (File:Park bench John Taylor Park, Largo, Florida 01.JPG)
+- Author: Philipp Michel Reichold
+- License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- File page: https://commons.wikimedia.org/wiki/File:Park_bench_John_Taylor_Park,_Largo,_Florida_01.JPG
 
 ### `images/easy-13.jpg` — Easy question 13
 - Source: Wikimedia Commons (File:Dog eye makro.jpg)
@@ -235,10 +235,8 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/a/a6/Scottish_Borders_Landscape.jpg
 
 ### `images/easy-42.jpg` — Easy question 42
-- Source: Wikimedia Commons (File:Konza Prairie, Geary County, (Ashland) Kansas 2005 (6550732639).jpg)
-- Author: inkknife_2000 (7.5 million views +)
-- License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:Konza_Prairie,_Geary_County,_(Ashland)_Kansas_2005_(6550732639).jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/labrador/n02099712_8790.jpg
 
 ### `images/easy-43.jpg` — Easy question 43
 - Source: Wikimedia Commons (File:Vizsla Dog At Johnson Sauk Trail Lake.jpg)
@@ -304,10 +302,8 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/9/92/Running_faster_%2811899146954%29.jpg
 
 ### `images/medium-03.jpg` — Medium question 3
-- Source: Wikimedia Commons (File:Maniniaro - Angelus Peak, Nelson Lakes National Park, New Zealand.jpg)
-- Author: Michal Klajban
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:Maniniaro_-_Angelus_Peak,_Nelson_Lakes_National_Park,_New_Zealand.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/boxer/n02108089_4119.jpg
 
 ### `images/medium-04.jpg` — Medium question 4
 - Source: Wikimedia Commons (File:Buckingham Palace, London - April 2009.jpg)
@@ -323,10 +319,8 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - File page: https://commons.wikimedia.org/wiki/File:QWERTY_keyboard.jpg
 
 ### `images/medium-06.jpg` — Medium question 6
-- Source: Wikimedia Commons (File:001 Tacos de carnitas, carne asada y al pastor.jpg)
-- Author: Larry Miller
-- License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/beagle/n02088364_2360.jpg
 
 ### `images/medium-07.jpg` — Medium question 7
 - Source: Wikimedia Commons (File:Kuznetsk Alatau 1.jpg)
@@ -412,10 +406,8 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/8/8c/Africanis_4.jpg
 
 ### `images/medium-20.jpg` — Medium question 20
-- Source: Wikimedia Commons (File:Freedom Park Dog Park.jpeg)
-- Author: GA_Kevin
-- License: [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)
-- File page: https://commons.wikimedia.org/wiki/File:Freedom_Park_Dog_Park.jpeg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/husky/n02110185_4294.jpg
 
 ### `images/medium-21.jpg` — Medium question 21
 - Source: Wikimedia Commons (File:French bulldog - head tilt.jpg)
@@ -432,10 +424,8 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/0/03/Ultrasonido_de_perra_Pekines_a_los_40_d%C3%ADas.jpg
 
 ### `images/medium-23.jpg` — Medium question 23
-- Source: Wikimedia Commons (File:Bernese-newfoundland-mother-feeding-puppies-meath-ireland.jpg)
-- Author: Sharon Byrne Photography
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:Bernese-newfoundland-mother-feeding-puppies-meath-ireland.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/retriever-golden/sasha_delgado.jpg
 
 ### `images/medium-24.jpg` — Medium question 24
 - Source: Wikimedia Commons (File:Keele Management Centre car park in the evening sun - geograph.org.uk - 2122285.jpg)
@@ -744,10 +734,8 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - File page: https://commons.wikimedia.org/wiki/File:A_Finnish_Spitz.jpg
 
 ### `images/hard-23.jpg` — Hard question 23
-- Source: Wikimedia Commons (File:Deputy Mayor visits the Beacon Centre to mark International Assistance Dog Week (51359721059).jpg)
-- Author: Dudley Council from England
-- License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:Deputy_Mayor_visits_the_Beacon_Centre_to_mark_International_Assistance_Dog_Week_(51359721059).jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/shiba/shiba-2.jpg
 
 ### `images/hard-24.jpg` — Hard question 24
 - Source: Wikimedia Commons (File:Italy - birthday cake with candles 4.jpg)
@@ -842,10 +830,8 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/9/94/Grand_Prix_de_Chamb%C3%A9ry_2022_%28Podium%29.JPG
 
 ### `images/hard-39.jpg` — Hard question 39
-- Source: Wikimedia Commons (File:Sunny summer day at Ponsler Wayside.jpg)
-- Author: Rick Obst
-- License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:Sunny_summer_day_at_Ponsler_Wayside.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/beagle/n02088364_13809.jpg
 
 ### `images/hard-40.jpg` — Hard question 40
 - Source: Wikimedia Commons (File:Fine rotative table Microscope 5 (12996283235).jpg)
@@ -882,10 +868,8 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://images.dog.ceo/breeds/bouvier/n02106382_1131.jpg
 
 ### `images/hard-46.jpg` — Hard question 46
-- Source: Wikimedia Commons (File:Death Valley Mesquite Flats Sand Dunes 2013.jpg)
-- Author: Tuxyso
-- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
-- File page: https://commons.wikimedia.org/wiki/File:Death_Valley_Mesquite_Flats_Sand_Dunes_2013.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/bulldog-english/jager-2.jpg
 
 ### `images/hard-47.jpg` — Hard question 47
 - Source: Wikimedia Commons (File:Schönwald im Schwarzwald, Escheckstraße -- 2025 -- 0150.jpg)
