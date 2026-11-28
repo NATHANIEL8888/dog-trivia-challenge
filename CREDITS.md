@@ -51,11 +51,8 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/2/27/Begging_%284882730182%29.jpg
 
 ### `images/easy-09.jpg` — Easy question 9
-- Source: Wikimedia Commons (File:Border Collie panting.jpg)
-- Author: Thomas Vaclavek from Woodstock, USA
-- License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:Border_Collie_panting.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/c/c4/Border_Collie_panting.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/retriever-flatcoated/n02099267_838.jpg
 
 ### `images/easy-10.jpg` — Easy question 10
 - Source: Wikimedia Commons (File:Picography-shiba-inu-dog-forest-walk-sm-1.jpg)
@@ -69,15 +66,16 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://images.dog.ceo/breeds/corgi-cardigan/n02113186_2419.jpg
 
 ### `images/easy-12.jpg` — Easy question 12
-- Source: Wikimedia Commons (File:A girl and her dog.jpg)
-- Author: Dave Buchwald
-- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
-- File page: https://commons.wikimedia.org/wiki/File:A_girl_and_her_dog.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/7/71/A_girl_and_her_dog.jpg
+- Source: Wikimedia Commons (File:Tying friendship bracelet.jpg)
+- Author: Satbir Singh
+- License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- File page: https://commons.wikimedia.org/wiki/File:Tying_friendship_bracelet.jpg
 
 ### `images/easy-13.jpg` — Easy question 13
-- Source: [Dog CEO API](https://dog.ceo/dog-api/)
-- Image URL: https://images.dog.ceo/breeds/samoyed/n02111889_6419.jpg
+- Source: Wikimedia Commons (File:Dog eye makro.jpg)
+- Author: Christian Pietzsch
+- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- File page: https://commons.wikimedia.org/wiki/File:Dog_eye_makro.jpg
 
 ### `images/easy-14.jpg` — Easy question 14
 - Source: Wikimedia Commons (File:Dog tv.jpg)
@@ -94,18 +92,14 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/2/24/20161203%E4%B8%8A%E6%B5%B7%E8%BF%AA%E5%A3%AB%E5%B0%BC%E4%B9%90%E5%9B%AD%E5%8D%8E%E7%89%B9%E8%BF%AA%E5%A3%AB%E5%B0%BC%E4%B8%8E%E7%B1%B3%E8%80%81%E9%BC%A0%E9%93%9C%E5%83%8F.jpg
 
 ### `images/easy-16.jpg` — Easy question 16
-- Source: Wikimedia Commons (File:Cats sleeping on a dog bed.jpg)
-- Author: Aduncan2015
-- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
-- File page: https://commons.wikimedia.org/wiki/File:Cats_sleeping_on_a_dog_bed.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/2/28/Cats_sleeping_on_a_dog_bed.jpg
+- Source: Wikimedia Commons (File:Maltipoo with rope toy (95554).jpg)
+- Author: Rhododendrites
+- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- File page: https://commons.wikimedia.org/wiki/File:Maltipoo_with_rope_toy_(95554).jpg
 
 ### `images/easy-17.jpg` — Easy question 17
-- Source: Wikimedia Commons (File:Frankie the Border Collie (aka "Border Collie Frankie").jpg)
-- Author: Artgeller
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:Frankie_the_Border_Collie_(aka_%22Border_Collie_Frankie%22).jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/3/3a/Frankie_the_Border_Collie_%28aka_%22Border_Collie_Frankie%22%29.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/spaniel-brittany/n02101388_3064.jpg
 
 ### `images/easy-18.jpg` — Easy question 18
 - Source: Wikimedia Commons (File:West Highland White Terrier lying on lawn May 2023.jpg)
@@ -148,11 +142,8 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://images.dog.ceo/breeds/redbone/n02090379_5508.jpg
 
 ### `images/easy-25.jpg` — Easy question 25
-- Source: Wikimedia Commons (File:Full moon over Gullmarn fjord at Holma Marina 2.jpg)
-- Author: W.carter
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:Full_moon_over_Gullmarn_fjord_at_Holma_Marina_2.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/9/97/Full_moon_over_Gullmarn_fjord_at_Holma_Marina_2.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/hound-ibizan/n02091244_142.jpg
 
 ### `images/easy-26.jpg` — Easy question 26
 - Source: [Dog CEO API](https://dog.ceo/dog-api/)
@@ -166,22 +157,20 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/3/3a/SH_Dick_and_Jinny_and_Jake_%2815329061696%29.jpg
 
 ### `images/easy-28.jpg` — Easy question 28
-- Source: Wikimedia Commons (File:Barbet Puppies born 2018 in the United States.jpg)
-- Author: Stacyable
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:Barbet_Puppies_born_2018_in_the_United_States.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/5/51/Barbet_Puppies_born_2018_in_the_United_States.jpg
+- Source: Wikimedia Commons (File:01 puppy portrait Kim 8 weeks.jpg)
+- Author: Marilyn Peddle
+- License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- File page: https://commons.wikimedia.org/wiki/File:01_puppy_portrait_Kim_8_weeks.jpg
 
 ### `images/easy-29.jpg` — Easy question 29
 - Source: [Dog CEO API](https://dog.ceo/dog-api/)
 - Image URL: https://images.dog.ceo/breeds/labrador/n02099712_7497.jpg
 
 ### `images/easy-30.jpg` — Easy question 30
-- Source: Wikimedia Commons (File:Cologne Germany Flock-of-sheep-01.jpg)
-- Author: CEphoto, Uwe Aranas
-- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
-- File page: https://commons.wikimedia.org/wiki/File:Cologne_Germany_Flock-of-sheep-01.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/7/73/Cologne_Germany_Flock-of-sheep-01.jpg
+- Source: Wikimedia Commons (File:Red Barn Farms - Palouse Barn 7.jpg)
+- Author: Gardenjoy
+- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- File page: https://commons.wikimedia.org/wiki/File:Red_Barn_Farms_-_Palouse_Barn_7.jpg
 
 ### `images/easy-31.jpg` — Easy question 31
 - Source: Wikimedia Commons (File:North Las Vegas Police Department K9 Team.jpg)
@@ -191,15 +180,14 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/c/ce/North_Las_Vegas_Police_Department_K9_Team.jpg
 
 ### `images/easy-32.jpg` — Easy question 32
-- Source: Wikimedia Commons (File:Golden wheat field 2.jpg)
-- Author: Nupur Dasgupta
+- Source: Wikimedia Commons (File:Dog on a Stick (2483492371).jpg)
+- Author: Spider.Dog from United Kingdom
 - License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:Golden_wheat_field_2.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/1/16/Golden_wheat_field_2.jpg
+- File page: https://commons.wikimedia.org/wiki/File:Dog_on_a_Stick_(2483492371).jpg
 
 ### `images/easy-33.jpg` — Easy question 33
 - Source: [Dog CEO API](https://dog.ceo/dog-api/)
-- Image URL: https://images.dog.ceo/breeds/papillon/n02086910_592.jpg
+- Image URL: https://images.dog.ceo/breeds/retriever-chesapeake/n02099849_513.jpg
 
 ### `images/easy-34.jpg` — Easy question 34
 - Source: Wikimedia Commons (File:Street dog in pune.jpg)
@@ -217,25 +205,20 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://images.dog.ceo/breeds/collie-border/n02106166_1133.jpg
 
 ### `images/easy-37.jpg` — Easy question 37
-- Source: Wikimedia Commons (File:Puppy in a basket (46386869994).jpg)
-- Author: Jernej Furman from Slovenia
-- License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:Puppy_in_a_basket_(46386869994).jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/6/66/Puppy_in_a_basket_%2846386869994%29.jpg
+- Source: Wikimedia Commons (File:French Bulldog puppy 259A41731102.jpg)
+- Author: Betty Wills (Atsme)
+- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- File page: https://commons.wikimedia.org/wiki/File:French_Bulldog_puppy_259A41731102.jpg
 
 ### `images/easy-38.jpg` — Easy question 38
-- Source: Wikimedia Commons (File:2008-06-18 Dogs meeting.jpg)
-- Author: Ildar Sagdejev (Specious)
-- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
-- File page: https://commons.wikimedia.org/wiki/File:2008-06-18_Dogs_meeting.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/3/30/2008-06-18_Dogs_meeting.jpg
+- Source: Wikimedia Commons (File:Two dogs sitting outdoors.jpg)
+- Author: Sanskritidubey
+- License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- File page: https://commons.wikimedia.org/wiki/File:Two_dogs_sitting_outdoors.jpg
 
 ### `images/easy-39.jpg` — Easy question 39
-- Source: Wikimedia Commons (File:AS IT WAS A BEAUTIFUL DAY I WALKED ALONG THE GRAND CANAL (THE TRAM STOP AT CHARLEMONT TO THE ROBERT EMMET BRIDGE AT HAROLDS CROSS)-149437.jpg)
-- Author: William Murphy
-- License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:AS_IT_WAS_A_BEAUTIFUL_DAY_I_WALKED_ALONG_THE_GRAND_CANAL_(THE_TRAM_STOP_AT_CHARLEMONT_TO_THE_ROBERT_EMMET_BRIDGE_AT_HAROLDS_CROSS)-149437.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/3/38/AS_IT_WAS_A_BEAUTIFUL_DAY_I_WALKED_ALONG_THE_GRAND_CANAL_%28THE_TRAM_STOP_AT_CHARLEMONT_TO_THE_ROBERT_EMMET_BRIDGE_AT_HAROLDS_CROSS%29-149437.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/shiba/shiba-11.jpg
 
 ### `images/easy-40.jpg` — Easy question 40
 - Source: Wikimedia Commons (File:Lying dog.jpg)
@@ -252,11 +235,10 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/a/a6/Scottish_Borders_Landscape.jpg
 
 ### `images/easy-42.jpg` — Easy question 42
-- Source: Wikimedia Commons (File:Cool dog 2208-1468.jpg)
-- Author: Mozzihh
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:Cool_dog_2208-1468.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/3/34/Cool_dog_2208-1468.jpg
+- Source: Wikimedia Commons (File:Konza Prairie, Geary County, (Ashland) Kansas 2005 (6550732639).jpg)
+- Author: inkknife_2000 (7.5 million views +)
+- License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- File page: https://commons.wikimedia.org/wiki/File:Konza_Prairie,_Geary_County,_(Ashland)_Kansas_2005_(6550732639).jpg
 
 ### `images/easy-43.jpg` — Easy question 43
 - Source: Wikimedia Commons (File:Vizsla Dog At Johnson Sauk Trail Lake.jpg)
@@ -277,11 +259,10 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://images.dog.ceo/breeds/whippet/n02091134_3263.jpg
 
 ### `images/easy-46.jpg` — Easy question 46
-- Source: Wikimedia Commons (File:Small dog looks out the open window of the car. (50011302593).jpg)
-- Author: Jernej Furman from Slovenia
-- License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:Small_dog_looks_out_the_open_window_of_the_car._(50011302593).jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/3/3d/Small_dog_looks_out_the_open_window_of_the_car._%2850011302593%29.jpg
+- Source: Wikimedia Commons (File:Mercedes-Benz 220 Cabriolet, Cockpit, 1951-55 (2017-07-02 Sp).JPG)
+- Author: Lothar Spurzem
+- License: [CC BY-SA 2.0 de](https://creativecommons.org/licenses/by-sa/2.0/de/deed.en)
+- File page: https://commons.wikimedia.org/wiki/File:Mercedes-Benz_220_Cabriolet,_Cockpit,_1951-55_(2017-07-02_Sp).JPG
 
 ### `images/easy-47.jpg` — Easy question 47
 - Source: Wikimedia Commons (File:Lost Dog - Have you seen Sirius.jpg)
@@ -323,11 +304,10 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/9/92/Running_faster_%2811899146954%29.jpg
 
 ### `images/medium-03.jpg` — Medium question 3
-- Source: Wikimedia Commons (File:GreatStBernardPassAugust232023 03.jpg)
-- Author: Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר
+- Source: Wikimedia Commons (File:Maniniaro - Angelus Peak, Nelson Lakes National Park, New Zealand.jpg)
+- Author: Michal Klajban
 - License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:GreatStBernardPassAugust232023_03.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/f/f0/GreatStBernardPassAugust232023_03.jpg
+- File page: https://commons.wikimedia.org/wiki/File:Maniniaro_-_Angelus_Peak,_Nelson_Lakes_National_Park,_New_Zealand.jpg
 
 ### `images/medium-04.jpg` — Medium question 4
 - Source: Wikimedia Commons (File:Buckingham Palace, London - April 2009.jpg)
@@ -337,18 +317,16 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/b/b4/Buckingham_Palace%2C_London_-_April_2009.jpg
 
 ### `images/medium-05.jpg` — Medium question 5
-- Source: Wikimedia Commons (File:Itsukushima Gate.jpg)
-- Author: JordyMeow
+- Source: Wikimedia Commons (File:QWERTY keyboard.jpg)
+- Author: MichaelMaggs
 - License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
-- File page: https://commons.wikimedia.org/wiki/File:Itsukushima_Gate.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/0/0e/Itsukushima_Gate.jpg
+- File page: https://commons.wikimedia.org/wiki/File:QWERTY_keyboard.jpg
 
 ### `images/medium-06.jpg` — Medium question 6
-- Source: Wikimedia Commons (File:Mapa de los estados de México (sin etiquetas).png)
-- Author: BrankoMarinovic99
-- License: [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)
-- File page: https://commons.wikimedia.org/wiki/File:Mapa_de_los_estados_de_M%C3%A9xico_(sin_etiquetas).png
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/c/ce/Mapa_de_los_estados_de_M%C3%A9xico_%28sin_etiquetas%29.png
+- Source: Wikimedia Commons (File:001 Tacos de carnitas, carne asada y al pastor.jpg)
+- Author: Larry Miller
+- License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- File page: https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg
 
 ### `images/medium-07.jpg` — Medium question 7
 - Source: Wikimedia Commons (File:Kuznetsk Alatau 1.jpg)
@@ -372,11 +350,10 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/8/88/Baggage_Claim_at_T3_Heathrow_Airport_-_geograph.org.uk_-_7187688.jpg
 
 ### `images/medium-10.jpg` — Medium question 10
-- Source: Wikimedia Commons (File:Ducks on the lake - geograph.org.uk - 2539705.jpg)
-- Author: David Robinson
-- License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:Ducks_on_the_lake_-_geograph.org.uk_-_2539705.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/c/c6/Ducks_on_the_lake_-_geograph.org.uk_-_2539705.jpg
+- Source: Wikimedia Commons (File:Autumn-lake-morning-foliage - Virginia - ForestWander.jpg)
+- Author: ForestWander
+- License: [CC BY-SA 3.0 us](https://creativecommons.org/licenses/by-sa/3.0/us/deed.en)
+- File page: https://commons.wikimedia.org/wiki/File:Autumn-lake-morning-foliage_-_Virginia_-_ForestWander.jpg
 
 ### `images/medium-11.jpg` — Medium question 11
 - Source: Wikimedia Commons (File:Hundepfeife01.JPG)
@@ -393,11 +370,10 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/7/73/Wild_dog_sunbathing.jpg
 
 ### `images/medium-13.jpg` — Medium question 13
-- Source: Wikimedia Commons (File:Balloons huey.jpg)
-- Author: wsilver
-- License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:Balloons_huey.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/8/86/Balloons_huey.jpg
+- Source: Wikimedia Commons (File:Portrait of a dog on red tiles in Loja, Ecuador.jpg)
+- Author: Martín Vasco
+- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- File page: https://commons.wikimedia.org/wiki/File:Portrait_of_a_dog_on_red_tiles_in_Loja,_Ecuador.jpg
 
 ### `images/medium-14.jpg` — Medium question 14
 - Source: [Dog CEO API](https://dog.ceo/dog-api/)
@@ -436,11 +412,10 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/8/8c/Africanis_4.jpg
 
 ### `images/medium-20.jpg` — Medium question 20
-- Source: Wikimedia Commons (File:Playing dogs in Lindenhof.JPG)
-- Author: Ximeg
-- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
-- File page: https://commons.wikimedia.org/wiki/File:Playing_dogs_in_Lindenhof.JPG
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/e/ec/Playing_dogs_in_Lindenhof.JPG
+- Source: Wikimedia Commons (File:Freedom Park Dog Park.jpeg)
+- Author: GA_Kevin
+- License: [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- File page: https://commons.wikimedia.org/wiki/File:Freedom_Park_Dog_Park.jpeg
 
 ### `images/medium-21.jpg` — Medium question 21
 - Source: Wikimedia Commons (File:French bulldog - head tilt.jpg)
@@ -457,11 +432,10 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/0/03/Ultrasonido_de_perra_Pekines_a_los_40_d%C3%ADas.jpg
 
 ### `images/medium-23.jpg` — Medium question 23
-- Source: Wikimedia Commons (File:Cur puppies.JPG)
-- Author: Boksi
-- License: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
-- File page: https://commons.wikimedia.org/wiki/File:Cur_puppies.JPG
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/d/db/Cur_puppies.JPG
+- Source: Wikimedia Commons (File:Bernese-newfoundland-mother-feeding-puppies-meath-ireland.jpg)
+- Author: Sharon Byrne Photography
+- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- File page: https://commons.wikimedia.org/wiki/File:Bernese-newfoundland-mother-feeding-puppies-meath-ireland.jpg
 
 ### `images/medium-24.jpg` — Medium question 24
 - Source: Wikimedia Commons (File:Keele Management Centre car park in the evening sun - geograph.org.uk - 2122285.jpg)
@@ -524,11 +498,8 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/5/54/Dachshund_Greta_on_bed.jpg
 
 ### `images/medium-33.jpg` — Medium question 33
-- Source: Wikimedia Commons (File:Paw prints snow.JPG)
-- Author: Jdude
-- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
-- File page: https://commons.wikimedia.org/wiki/File:Paw_prints_snow.JPG
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/6/61/Paw_prints_snow.JPG
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/corgi-cardigan/n02113186_6415.jpg
 
 ### `images/medium-34.jpg` — Medium question 34
 - Source: [Dog CEO API](https://dog.ceo/dog-api/)
@@ -577,32 +548,28 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/e/ec/Savanna_Scrub_Serengeti_Tanzania_Nov26_A7R_07345.jpg
 
 ### `images/medium-41.jpg` — Medium question 41
-- Source: Wikimedia Commons (File:Sheep pasture and mountain - geograph.org.uk - 4873997.jpg)
-- Author: Jim Barton
-- License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:Sheep_pasture_and_mountain_-_geograph.org.uk_-_4873997.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/9/9c/Sheep_pasture_and_mountain_-_geograph.org.uk_-_4873997.jpg
+- Source: Wikimedia Commons (File:Orchids on Alpine meadows.jpg)
+- Author: Peter Sabol
+- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- File page: https://commons.wikimedia.org/wiki/File:Orchids_on_Alpine_meadows.jpg
 
 ### `images/medium-42.jpg` — Medium question 42
-- Source: Wikimedia Commons (File:Fond Du Lac County Kennel Club (4025523902).jpg)
-- Author: SheltieBoy from USA
-- License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:Fond_Du_Lac_County_Kennel_Club_(4025523902).jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/e/e5/Fond_Du_Lac_County_Kennel_Club_%284025523902%29.jpg
+- Source: Wikimedia Commons (File:Ca 1970 mechanical stopwatch by Herwins Switzerland.jpg)
+- Author: R. Henrik Nilsson
+- License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- File page: https://commons.wikimedia.org/wiki/File:Ca_1970_mechanical_stopwatch_by_Herwins_Switzerland.jpg
 
 ### `images/medium-43.jpg` — Medium question 43
-- Source: Wikimedia Commons (File:OC Fair 2023 award ribbons.jpg)
-- Author: Eric Polk
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:OC_Fair_2023_award_ribbons.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/c/c4/OC_Fair_2023_award_ribbons.jpg
+- Source: Wikimedia Commons (File:Briard dog show.jpg)
+- Author: M Glasgow
+- License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- File page: https://commons.wikimedia.org/wiki/File:Briard_dog_show.jpg
 
 ### `images/medium-44.jpg` — Medium question 44
-- Source: Wikimedia Commons (File:Cooper the bloodhound meets and greets friend.jpg)
-- Author: Nancy Wong
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:Cooper_the_bloodhound_meets_and_greets_friend.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/0/0c/Cooper_the_bloodhound_meets_and_greets_friend.jpg
+- Source: Wikimedia Commons (File:Walking Dogs (Unsplash).jpg)
+- Author: Matt Nelson mnelson
+- License: [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- File page: https://commons.wikimedia.org/wiki/File:Walking_Dogs_(Unsplash).jpg
 
 ### `images/medium-45.jpg` — Medium question 45
 - Source: Wikimedia Commons (File:Chewy Puppy.jpg)
@@ -665,11 +632,10 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/7/7c/Balto_rock_jeh.jpg
 
 ### `images/hard-04.jpg` — Hard question 4
-- Source: Wikimedia Commons (File:The Tanzoumaitak cave painting in Tassili n'ajjer.jpg)
-- Author: IssamBarhoumi
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:The_Tanzoumaitak_cave_painting_in_Tassili_n%27ajjer.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/7/75/The_Tanzoumaitak_cave_painting_in_Tassili_n%27ajjer.jpg
+- Source: Wikimedia Commons (File:Hourglass with sand.jpg)
+- Author: John Morgan
+- License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- File page: https://commons.wikimedia.org/wiki/File:Hourglass_with_sand.jpg
 
 ### `images/hard-05.jpg` — Hard question 5
 - Source: Wikimedia Commons (File:Balance scale IMGP9755.jpg)
@@ -714,11 +680,10 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/5/53/Liberty_theatre_movie_camera_2022.jpg
 
 ### `images/hard-11.jpg` — Hard question 11
-- Source: Wikimedia Commons (File:Edinburgh cannon and old town 20211020.jpg)
-- Author: Daniel Kraft
-- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
-- File page: https://commons.wikimedia.org/wiki/File:Edinburgh_cannon_and_old_town_20211020.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/0/04/Edinburgh_cannon_and_old_town_20211020.jpg
+- Source: Wikimedia Commons (File:Мацева2.jpg)
+- Author: Андрій Марусов
+- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- File page: https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%86%D0%B5%D0%B2%D0%B02.jpg
 
 ### `images/hard-12.jpg` — Hard question 12
 - Source: Wikimedia Commons (File:St Joseph Missouri River.jpg)
@@ -728,43 +693,28 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/6/6b/St_Joseph_Missouri_River.jpg
 
 ### `images/hard-13.jpg` — Hard question 13
-- Source: Wikimedia Commons (File:St John's Harbour, Newfoundland - panoramio.jpg)
-- Author: A J Butler
-- License: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
-- File page: https://commons.wikimedia.org/wiki/File:St_John%27s_Harbour,_Newfoundland_-_panoramio.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/d/df/St_John%27s_Harbour%2C_Newfoundland_-_panoramio.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/labrador/n02099712_7481.jpg
 
 ### `images/hard-14.jpg` — Hard question 14
-- Source: Wikimedia Commons (File:Old coins of the Philippines 01.jpg)
-- Author: RamaGaspar
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:Old_coins_of_the_Philippines_01.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/c/cc/Old_coins_of_the_Philippines_01.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/doberman/n02107142_4653.jpg
 
 ### `images/hard-15.jpg` — Hard question 15
-- Source: Wikimedia Commons (File:Børsen Copenhagen Denmark.jpg)
-- Author: Jebulon
-- License: [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)
-- File page: https://commons.wikimedia.org/wiki/File:B%C3%B8rsen_Copenhagen_Denmark.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/3/32/B%C3%B8rsen_Copenhagen_Denmark.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/dane-great/n02109047_2630.jpg
 
 ### `images/hard-16.jpg` — Hard question 16
-- Source: Wikimedia Commons (File:Dalmatia coast.jpg)
-- Author: See the Commons file page
-- License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:Dalmatia_coast.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/2/20/Dalmatia_coast.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/dalmatian/cooper1.jpg
 
 ### `images/hard-17.jpg` — Hard question 17
 - Source: [Dog CEO API](https://dog.ceo/dog-api/)
 - Image URL: https://images.dog.ceo/breeds/setter-irish/n02100877_511.jpg
 
 ### `images/hard-18.jpg` — Hard question 18
-- Source: Wikimedia Commons (File:202504 Fierce dog at night in 新北市雙溪區,臺灣.jpg)
-- Author: Junyu-K
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:202504_Fierce_dog_at_night_in_%E6%96%B0%E5%8C%97%E5%B8%82%E9%9B%99%E6%BA%AA%E5%8D%80,%E8%87%BA%E7%81%A3.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/3/3b/202504_Fierce_dog_at_night_in_%E6%96%B0%E5%8C%97%E5%B8%82%E9%9B%99%E6%BA%AA%E5%8D%80%2C%E8%87%BA%E7%81%A3.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/schipperke/n02104365_9369.jpg
 
 ### `images/hard-19.jpg` — Hard question 19
 - Source: Wikimedia Commons (File:Alaska Red Fox (Vulpes vulpes).jpg)
@@ -788,18 +738,16 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/3/39/Composition_ruins_Pompeii.jpg
 
 ### `images/hard-22.jpg` — Hard question 22
-- Source: Wikimedia Commons (File:View of Empire State Building from Rockefeller Center New York City dllu.jpg)
-- Author: Dllu
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/0/05/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg
+- Source: Wikimedia Commons (File:A Finnish Spitz.jpg)
+- Author: audrey_sel
+- License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- File page: https://commons.wikimedia.org/wiki/File:A_Finnish_Spitz.jpg
 
 ### `images/hard-23.jpg` — Hard question 23
-- Source: Wikimedia Commons (File:(20250417) Blood glucose meter 09.jpg)
-- Author: Roy Zuo
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:(20250417)_Blood_glucose_meter_09.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/a/af/%2820250417%29_Blood_glucose_meter_09.jpg
+- Source: Wikimedia Commons (File:Deputy Mayor visits the Beacon Centre to mark International Assistance Dog Week (51359721059).jpg)
+- Author: Dudley Council from England
+- License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- File page: https://commons.wikimedia.org/wiki/File:Deputy_Mayor_visits_the_Beacon_Centre_to_mark_International_Assistance_Dog_Week_(51359721059).jpg
 
 ### `images/hard-24.jpg` — Hard question 24
 - Source: Wikimedia Commons (File:Italy - birthday cake with candles 4.jpg)
@@ -809,11 +757,8 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/2/21/Italy_-_birthday_cake_with_candles_4.jpg
 
 ### `images/hard-25.jpg` — Hard question 25
-- Source: Wikimedia Commons (File:Shimokitazawa Teddy bears-20091016-RM-191205.jpg)
-- Author: Reinhold Möller Ermell
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:Shimokitazawa_Teddy_bears-20091016-RM-191205.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/5/5a/Shimokitazawa_Teddy_bears-20091016-RM-191205.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/collie-border/n02106166_1056.jpg
 
 ### `images/hard-26.jpg` — Hard question 26
 - Source: Wikimedia Commons (File:Chinese Shar-Pei puppies.jpg)
@@ -823,11 +768,8 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/9/94/Chinese_Shar-Pei_puppies.jpg
 
 ### `images/hard-27.jpg` — Hard question 27
-- Source: Wikimedia Commons (File:Glen Coe, Scottish Hightlands.jpg)
-- Author: JavierOlivares
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:Glen_Coe,_Scottish_Hightlands.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/4/47/Glen_Coe%2C_Scottish_Hightlands.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/retriever-golden/n02099601_7119.jpg
 
 ### `images/hard-28.jpg` — Hard question 28
 - Source: Wikimedia Commons (File:Image of bakarwal dog.jpg)
@@ -851,11 +793,8 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/d/d5/North_Fa%C3%A7ade_White_House.JPG
 
 ### `images/hard-31.jpg` — Hard question 31
-- Source: Wikimedia Commons (File:I dug a whole hole! (5542931744).jpg)
-- Author: Peter O'Connor aka anemoneprojectors
-- License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:I_dug_a_whole_hole!_(5542931744).jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/6/6f/I_dug_a_whole_hole%21_%285542931744%29.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/terrier-yorkshire/n02094433_515.jpg
 
 ### `images/hard-32.jpg` — Hard question 32
 - Source: Wikimedia Commons (File:M Faraday Lab H Moore.jpg)
@@ -872,11 +811,10 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/7/70/Snowy_Peaks_in_the_Water_-_Alaska%2C_Chugach_mountains.jpg
 
 ### `images/hard-34.jpg` — Hard question 34
-- Source: Wikimedia Commons (File:Auerbach open.jpg)
-- Author: LA2
-- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
-- File page: https://commons.wikimedia.org/wiki/File:Auerbach_open.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/5/5f/Auerbach_open.jpg
+- Source: Wikimedia Commons (File:Polish Scrabble tile 99.jpg)
+- Author: Getdincts
+- License: [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- File page: https://commons.wikimedia.org/wiki/File:Polish_Scrabble_tile_99.jpg
 
 ### `images/hard-35.jpg` — Hard question 35
 - Source: Wikimedia Commons (File:Sled dogs rest on straw beds outside Old Woman Cabin along the Iditarod National Historic Trail near Unalakleet (54392681472).jpg)
@@ -886,11 +824,8 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/7/77/Sled_dogs_rest_on_straw_beds_outside_Old_Woman_Cabin_along_the_Iditarod_National_Historic_Trail_near_Unalakleet_%2854392681472%29.jpg
 
 ### `images/hard-36.jpg` — Hard question 36
-- Source: Wikimedia Commons (File:Desert Sunset, Phoenix, AZ.jpg)
-- Author: Mwinog2777
-- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:Desert_Sunset,_Phoenix,_AZ.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/5/5b/Desert_Sunset%2C_Phoenix%2C_AZ.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/pug/n02110958_13993.jpg
 
 ### `images/hard-37.jpg` — Hard question 37
 - Source: Wikimedia Commons (File:Puppies used to smuggle heroin.jpg)
@@ -907,11 +842,10 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/9/94/Grand_Prix_de_Chamb%C3%A9ry_2022_%28Podium%29.JPG
 
 ### `images/hard-39.jpg` — Hard question 39
-- Source: Wikimedia Commons (File:Night Sky Stars Trees 02.jpg)
-- Author: Michael J. Bennett
-- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
-- File page: https://commons.wikimedia.org/wiki/File:Night_Sky_Stars_Trees_02.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/f/f0/Night_Sky_Stars_Trees_02.jpg
+- Source: Wikimedia Commons (File:Sunny summer day at Ponsler Wayside.jpg)
+- Author: Rick Obst
+- License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- File page: https://commons.wikimedia.org/wiki/File:Sunny_summer_day_at_Ponsler_Wayside.jpg
 
 ### `images/hard-40.jpg` — Hard question 40
 - Source: Wikimedia Commons (File:Fine rotative table Microscope 5 (12996283235).jpg)
@@ -921,25 +855,20 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/5/53/Fine_rotative_table_Microscope_5_%2812996283235%29.jpg
 
 ### `images/hard-41.jpg` — Hard question 41
-- Source: Wikimedia Commons (File:A finger pointing at the moon.jpg)
-- Author: ☻☺
+- Source: Wikimedia Commons (File:Chimpanzee, Kibale, Uganda (17893429069).jpg)
+- Author: Rod Waddington
 - License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:A_finger_pointing_at_the_moon.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/a/a2/A_finger_pointing_at_the_moon.jpg
+- File page: https://commons.wikimedia.org/wiki/File:Chimpanzee,_Kibale,_Uganda_(17893429069).jpg
 
 ### `images/hard-42.jpg` — Hard question 42
-- Source: Wikimedia Commons (File:A Miniature Poodle.jpg)
-- Author: daveynin
-- License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:A_Miniature_Poodle.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/d/dc/A_Miniature_Poodle.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/keeshond/n02112350_8391.jpg
 
 ### `images/hard-43.jpg` — Hard question 43
-- Source: Wikimedia Commons (File:Turnspit Dog Working.jpg)
-- Author: Henry Wigstead
-- License: Public domain
-- File page: https://commons.wikimedia.org/wiki/File:Turnspit_Dog_Working.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/6/6d/Turnspit_Dog_Working.jpg
+- Source: Wikimedia Commons (File:Handbook of ornament; a grammar of art, industrial and architectural designing in all its branches, for practical as well as theoretical use (1900) (14761491996).jpg)
+- Author: Internet Archive Book Images
+- License: [No restrictions](https://www.flickr.com/commons/usage/)
+- File page: https://commons.wikimedia.org/wiki/File:Handbook_of_ornament;_a_grammar_of_art,_industrial_and_architectural_designing_in_all_its_branches,_for_practical_as_well_as_theoretical_use_(1900)_(14761491996).jpg
 
 ### `images/hard-44.jpg` — Hard question 44
 - Source: Wikimedia Commons (File:Đại lộ Thăng Long - NKS.jpg)
@@ -953,11 +882,10 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://images.dog.ceo/breeds/bouvier/n02106382_1131.jpg
 
 ### `images/hard-46.jpg` — Hard question 46
-- Source: Wikimedia Commons (File:All Gizah Pyramids.jpg)
-- Author: Ricardo Liberato
-- License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
-- File page: https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/a/af/All_Gizah_Pyramids.jpg
+- Source: Wikimedia Commons (File:Death Valley Mesquite Flats Sand Dunes 2013.jpg)
+- Author: Tuxyso
+- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- File page: https://commons.wikimedia.org/wiki/File:Death_Valley_Mesquite_Flats_Sand_Dunes_2013.jpg
 
 ### `images/hard-47.jpg` — Hard question 47
 - Source: Wikimedia Commons (File:Schönwald im Schwarzwald, Escheckstraße -- 2025 -- 0150.jpg)
@@ -967,11 +895,10 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/c/cd/Sch%C3%B6nwald_im_Schwarzwald%2C_Escheckstra%C3%9Fe_--_2025_--_0150.jpg
 
 ### `images/hard-48.jpg` — Hard question 48
-- Source: Wikimedia Commons (File:Vostok 5 reentry capsule 02.jpg)
-- Author: Stolbovsky
-- License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
-- File page: https://commons.wikimedia.org/wiki/File:Vostok_5_reentry_capsule_02.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/0/06/Vostok_5_reentry_capsule_02.jpg
+- Source: Wikimedia Commons (File:Ares I-X launch 08.jpg)
+- Author: NASA/Sandra Joseph and Kevin O'Connell
+- License: [Public domain]()
+- File page: https://commons.wikimedia.org/wiki/File:Ares_I-X_launch_08.jpg
 
 ### `images/hard-49.jpg` — Hard question 49
 - Source: Wikimedia Commons (File:Attica 06-13 Sounion 20 Temple of Poseidon.jpg)
@@ -981,8 +908,5 @@ Breed photos marked “Dog CEO API” were downloaded from the [Dog CEO API](htt
 - Image URL: https://upload.wikimedia.org/wikipedia/commons/3/31/Attica_06-13_Sounion_20_Temple_of_Poseidon.jpg
 
 ### `images/hard-50.jpg` — Hard question 50
-- Source: Wikimedia Commons (File:Duke Forest misty morning h.jpg)
-- Author: Dcrjsr
-- License: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
-- File page: https://commons.wikimedia.org/wiki/File:Duke_Forest_misty_morning_h.jpg
-- Image URL: https://upload.wikimedia.org/wikipedia/commons/4/41/Duke_Forest_misty_morning_h.jpg
+- Source: [Dog CEO API](https://dog.ceo/dog-api/)
+- Image URL: https://images.dog.ceo/breeds/whippet/n02091134_15713.jpg
